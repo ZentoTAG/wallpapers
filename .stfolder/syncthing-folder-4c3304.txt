@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: ntwhn-rawkv
+created: 2026-12-15T00:52:02+05:00
